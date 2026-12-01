@@ -1,6 +1,6 @@
 All significant changes to this FHIR implementation guide will be documented on this page.
 
-### STU 7, v7.0.0 (2026-12-xx)
+### STU 7, v7.0.0 (2026-12-15)
 
 * [#402](https://github.com/hl7ch/ch-vacd/issues/402): Links in the ConceptMaps diagram do not work
 * [#403](https://github.com/hl7ch/ch-vacd/issues/403): URL for CDA-CH-VACD – Immunisation Content
