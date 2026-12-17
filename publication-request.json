@@ -2,6 +2,7 @@
   "package-id": "ch.fhir.ig.ch-vacd",
   "version": "7.0.0",
   "path": "http://fhir.ch/ig/ch-vacd/7.0.0",
+  "ci-build": "https://build.fhir.org/ig/hl7ch/ch-vacd",
   "mode": "milestone",
   "status": "trial-use",
   "sequence": "STU 7",
