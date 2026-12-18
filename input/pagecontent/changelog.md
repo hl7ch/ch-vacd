@@ -56,6 +56,7 @@ All significant changes to this FHIR implementation guide will be documented on 
 * [#379](https://github.com/hl7ch/ch-vacd/issues/379): UseCase 14 Impfecheck add diagram and change text
 * [#69](https://github.com/hl7ch/ch-vacd/issues/69): Travel information - Immunization Recommendation Request
 
+* Profile CH VACD Basic Immunization: markdown link instead of HTML in the description (required by the IG Publisher)
 
 ### STU 6, v6.0.0 (2025-12-16)
 
