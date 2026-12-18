@@ -84,7 +84,7 @@
         <title>
           <xsl:value-of select="$titleStr"/>
         </title>
-        <style>
+        <xsl:element name="style">
           body{
             margin-top: 0;
             margin-left: 10px;
@@ -232,7 +232,7 @@
             transition: max-height 0.2s ease-out;
             background-color: #f1f1f1;
           }
-        </style>
+        </xsl:element>
       </head>
       <body>
         <div class="header">
@@ -298,7 +298,7 @@
         -->
         <xsl:apply-templates select="fhir:section"/>
         </div>
-        <script>
+        <xsl:element name="script">
           var coll = document.getElementsByClassName("collapsible");
           var i;
           
@@ -313,7 +313,7 @@
               }
             });
           }
-          </script>
+          </xsl:element>
       </body>
     </html>
   </xsl:template>

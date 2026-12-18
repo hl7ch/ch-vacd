@@ -57,6 +57,7 @@ All significant changes to this FHIR implementation guide will be documented on 
 * [#69](https://github.com/hl7ch/ch-vacd/issues/69): Travel information - Immunization Recommendation Request
 
 * Profile CH VACD Basic Immunization: markdown link instead of HTML in the description (required by the IG Publisher)
+* Downloadable XSLT ChVacdDocumentToHTML: style and script written with xsl:element (same output; the IG Publisher no longer accepts literal style or script elements in files it checks)
 
 ### STU 6, v6.0.0 (2025-12-16)
 
