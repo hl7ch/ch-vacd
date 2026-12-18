@@ -1,5 +1,7 @@
 All significant changes to this FHIR implementation guide will be documented on this page.
 
+### v7.0.1 (unreleased)
+
 ### STU 7, v7.0.0 (2026-12-18)
 
 * [#402](https://github.com/hl7ch/ch-vacd/issues/402): Links in the ConceptMaps diagram do not work
