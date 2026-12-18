@@ -14,7 +14,11 @@ The mapping between the CH VACD Document and the CH IPS Document is described on
 The need to exchange information across borders has influenced the specification. The [International Patient Summary Implementation Guide (IPS)](http://hl7.org/fhir/uv/ips/) served as a basis in some areas (e.g., the [Immunization profile](http://hl7.org/fhir/uv/ips/StructureDefinition-Immunization-uv-ips.html)).
 Using international code systems such as SNOMED CT®, LOINC, EDQM and UCUM wherever possible increases compatibility across borders.
 
+<div markdown="1" class="stu-note">
+
 See the [changelog](changelog.html) for significant changes as well as open and closed issues.
+
+</div>
 
 **Download**: You can download this implementation guide in [NPM format](https://confluence.hl7.org/display/FHIR/NPM+Package+Specification) [here](../package.tgz).
 
